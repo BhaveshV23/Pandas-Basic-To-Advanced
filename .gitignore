@@ -1,6 +1,7 @@
 chipotle.tsv
 sub.csv
 train.pkl
+data
 
 # Virtual environment
 .venv/
